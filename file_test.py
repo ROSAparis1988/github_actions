@@ -1,20 +1,21 @@
-import pytest
-
 def test_calc_addition():
-    output = 2+4
-    assert output == 6
+    result = 2 + 4
+    assert result == 6
+
 
 def test_calc_substraction():
-  # Fonction test du résultat de 2-4
-    output = 2-4
-    assert output == -2
+    # Fonction test du résultat de 2 - 4
+    result = 2 - 4
+    assert result == -2
+
 
 def test_calc_multiply():
-  # Fonction test du résultat de 2*4
-    output = 2*4
-    assert output == 8
+    # Fonction test du résultat de 2 * 4
+    result = 2 * 4
+    assert result == 8
+
 
 def test_coucou():
-  # Fonction test si la résultat renvoie 'hello'
-    output='hello'
-    assert output == 'hello'
+    # Fonction test si le résultat renvoie 'hello'
+    result = "hello"
+    assert result == "hello"
